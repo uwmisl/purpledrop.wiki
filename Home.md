@@ -6,7 +6,7 @@ The PurpleDrop is an open source digital microfluidic (DMF) device designed at t
 
 ## Hydrophobic surface preparation
 
-In addition to the electronics hardware, you will need a hydrophobic dielectric layer and top plate. These provide the surfaces on which the drops are actuated. See [Hydrophobic Surface Preparation]() for instructions on how to assemble these.
+In addition to the electronics hardware, you will need a hydrophobic dielectric layer and top plate. These provide the surfaces on which the drops are actuated. See [[Hydrophobic Surface Preparation|]] for instructions on how to assemble these.
 
 ## PurpleDrop setup
 

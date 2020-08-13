@@ -10,7 +10,7 @@ In addition to the electronics hardware, you will need a hydrophobic dielectric 
 
 ## PurpleDrop setup
 
-See [PurpleDrop 6.0 Setup and Usage]() for instructions on how to setup and use the PurpleDrop hardware and software. 
+See [[PurpleDrop 6.0 Setup and Usage]] for instructions on how to setup and use the PurpleDrop hardware and software. 
 
 # Links
 

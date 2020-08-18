@@ -78,7 +78,9 @@ Simply run `pdserver`. This will launch a daemon task which will attempt to conn
 
 ### Connect to UI and configure parameters
 
-Open up a web browser, and connect to port 7000 on the host running the `pdserver` gateway, e.g. `http://localhost:7000/` if running locally.
+Open up a web browser, and connect to port 7000 on the host running the `pdserver` gateway, e.g. `http://localhost:7000/` if running locally. 
+
+[[/images/UI_example.png|UI Example Screenshot]]
 
 The main feature of the UI is a live display of the overhead camera, with a diagram of the electrodes overlayed, showing which electrodes are active and allowing the electrodes to be controlled interactively with mouse and keyboard. You can also use the UI for changing some board settings, by clicking the "Parameters" button at the top. The parameters can be changed, and they can be saved to persistent flash by clicking the "Save to Flash" button on the parameters dialog. 
 

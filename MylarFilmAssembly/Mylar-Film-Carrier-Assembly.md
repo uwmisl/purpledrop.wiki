@@ -24,7 +24,7 @@ The frame itself is made from FR4. The primary considerations for the material a
 
 PCB vendors expect designs to be uploaded in gerber format. The gerbers for the 100x74mm frame can be found here: [film_carrier_100x74_gerbers.zip]
 
-![5d1f7b144da9f19e28eba620ae272f26.png](0ea7e09a095846c18495899adeceadc4.png)
+[[/MylarFilmAsssembly/0ea7e09a095846c18495899adeceadc4.png|Frame Drawing]]
 
 ## Assembly Procedure
 

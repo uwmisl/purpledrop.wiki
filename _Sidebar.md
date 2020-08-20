@@ -1,2 +1,5 @@
 - [[Home]]
   - [[Hydrophobic Surface Preparation]]
+    - [[Mylar Film Carrier Assembly]]
+    - [[Top Plate Assembly]]
+  - [[PurpleDrop 6.0 Setup and Usage]]

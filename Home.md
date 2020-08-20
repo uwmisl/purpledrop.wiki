@@ -28,7 +28,7 @@ The drop actuation surface is provided by a removable cartridge board that insta
 
 [purpledrop-stm32](https://github.com/uwmisl/purpledrop-stm32) - The embedded software which runs on the PurpleDrop microcontroller
 
-[pdserver](https://github.com/uwmisl/pd-server) - The python driver/gateway for controlling a PurpleDrop
+[purpledrop-driver](https://github.com/uwmisl/purpledrop-driver) - The python driver/gateway for controlling a PurpleDrop
 
 [pdclient](https://github.com/uwmisl/pdclient) - A python library for controlling the PurpleDrop via the pdserver HTTP API
 

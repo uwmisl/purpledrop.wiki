@@ -24,7 +24,7 @@ The frame itself is made from FR4. The primary considerations for the material a
 
 PCB vendors expect designs to be uploaded in gerber format. The gerbers for the 100x74mm frame can be found here: [film_carrier_100x74_gerbers.zip]
 
-![5d1f7b144da9f19e28eba620ae272f26.png](../_resources/0ea7e09a095846c18495899adeceadc4.png)
+![5d1f7b144da9f19e28eba620ae272f26.png](0ea7e09a095846c18495899adeceadc4.png)
 
 ## Assembly Procedure
 
@@ -40,7 +40,7 @@ Place the frame down onto the adhesive, and press firmly.
 
 Using a knife and a cutting mat, cut away the excess adhesive film in the center and around the edges of the frame. 
 
-<img src="../_resources/8ed02e3365f6429dade6bf92c107193d.png" width="500"/>
+<img src="8ed02e3365f6429dade6bf92c107193d.png" width="500"/>
 
 ### 2. Apply mylar film to frame
 
@@ -48,7 +48,7 @@ Cut a length of the mylar film, approximately 8" (not critical, just enough to c
 
 Lay the mylar out on a clean work surface, and tape the four corners to the table such that the film is stretched out flat with minimal wrinkles. 
 
-<img src="../_resources/0ebac0101cc240039d1f5cf56b837046.png" width="500"/>
+<img src="0ebac0101cc240039d1f5cf56b837046.png" width="500"/>
 
 Peel the adhesive backing from the frame, and place it down onto the mylar, careful to center it so that the mylar covers the entire frame. 
 
@@ -76,4 +76,4 @@ Clean the electrode board to remove any debri, and spread a thin layer of 2.0cst
 
 Place the frame down onto the electrode board, and secure to the PCB with four 2-56 screws.
 
-<img src="../_resources/b4f10ce8646d4f549c05ac101c8c5dac.png" width="500"/>
+<img src="b4f10ce8646d4f549c05ac101c8c5dac.png" width="500"/>

@@ -22,9 +22,9 @@ The frame can be used to place a dielectric film with hydrophobic coating over t
 
 The frame itself is made from FR4. The primary considerations for the material are that it can survive the baking of the hydrophobic coating and a sufficiently low coefficient of thermal expansion so that it doesn't over stretch the mylar while heating, either causing tearing or a failure of the adhesive. For this reasons, many options -- such as laser cut acrylic, or 3D printed ABS -- will not perform well for this task. The frame can be ordered cheaply from a prototype PCB vendor, such as Seeed Fusion, as it is essentially a PCB with no copper or other layers.
 
-PCB vendors expect designs to be uploaded in gerber format. The gerbers for the 100x74mm frame can be found here: [film_carrier_100x74_gerbers.zip]
+PCB vendors expect designs to be uploaded in gerber format. The gerbers for the 100x74mm frame can be found here: [[film_carrier_100x74_gerbers.zip]]
 
-[[/MylarFilmAsssembly/0ea7e09a095846c18495899adeceadc4.png|Frame Drawing]]
+[[/MylarFilmAssembly/0ea7e09a095846c18495899adeceadc4.png|Frame Drawing]]
 
 ## Assembly Procedure
 
@@ -40,7 +40,7 @@ Place the frame down onto the adhesive, and press firmly.
 
 Using a knife and a cutting mat, cut away the excess adhesive film in the center and around the edges of the frame. 
 
-<img src="8ed02e3365f6429dade6bf92c107193d.png" width="500"/>
+[[/MylarFilmAssembly/8ed02e3365f6429dade6bf92c107193d.png]]
 
 ### 2. Apply mylar film to frame
 
@@ -48,7 +48,7 @@ Cut a length of the mylar film, approximately 8" (not critical, just enough to c
 
 Lay the mylar out on a clean work surface, and tape the four corners to the table such that the film is stretched out flat with minimal wrinkles. 
 
-<img src="0ebac0101cc240039d1f5cf56b837046.png" width="500"/>
+[[/MylarFilmAssembly/0ebac0101cc240039d1f5cf56b837046.png]]
 
 Peel the adhesive backing from the frame, and place it down onto the mylar, careful to center it so that the mylar covers the entire frame. 
 
@@ -75,5 +75,3 @@ Using a knife, puncture the film at the four screw holes in the frame to allow a
 Clean the electrode board to remove any debri, and spread a thin layer of 2.0cst silicone fluid onto the electrode board by brushing with a kim wipe, foam brush, or similar. 
 
 Place the frame down onto the electrode board, and secure to the PCB with four 2-56 screws.
-
-<img src="b4f10ce8646d4f549c05ac101c8c5dac.png" width="500"/>

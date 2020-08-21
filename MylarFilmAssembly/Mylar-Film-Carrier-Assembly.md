@@ -26,6 +26,10 @@ PCB vendors expect designs to be uploaded in gerber format. The gerbers for the 
 
 [[/MylarFilmAssembly/0ea7e09a095846c18495899adeceadc4.png|Frame Drawing]]
 
+## Video Instructions
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/S2PGfxDVaFA" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 ## Assembly Procedure
 
 ### 1. Apply adhesive to frame

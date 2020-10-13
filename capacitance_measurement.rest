@@ -42,8 +42,8 @@ is driven low and active pins are driven high. To apply a negative
 voltage, the top-plate is driven high along with all inactive pins and the active
 pins are driven low.
 
-.. _figure1:
-.. figure:: images/capacitance_sense_diagram.png
+.. figure:: ./images/capacitance_sense_diagram.png
+
 
   Figure 1
 

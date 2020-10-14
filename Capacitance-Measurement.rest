@@ -125,7 +125,7 @@ state (it is equivalent to writing all zeros to the shift register, without
 having to transfer the whole shift register).
 
 .. _figure3:
-.. figure:: images/blanking_diagram.png
+.. figure:: CapacitanceMeasurement/images/blanking_diagram.png
 
   Figure 3: HV507 timing sequence during capacitance measurement
 
@@ -135,7 +135,7 @@ together. Figure 4 shows two oscilloscope captures, the first without a drop
 present and the second with a drop covering the electrode being measured.
 
 .. _figure4:
-.. figure:: images/scope_capture.png
+.. figure:: CapacitanceMeasurement/images/scope_capture.png
 
   Figure 4: Note that integration time shown is longer than actual implementation
 
@@ -206,7 +206,7 @@ to a negative voltage.
 
 
 .. _figure5:
-.. figure:: images/active_measurement_sequence.png
+.. figure:: CapacitanceMeasurement/images/active_measurement_sequence.png
 
   Figure 5: Timing diagram illustrating the "active" capacitance measurement
 
@@ -215,7 +215,7 @@ to +V_HV volts. However, in all measurements the dielectric was charged
 to -V_HV a short and constant time before the current measurement. 
 
 .. _figure6:
-.. figure:: images/scan_measurement_sequence.png
+.. figure:: CapacitanceMeasurement/images/scan_measurement_sequence.png
 
   Figure 6: Timing diagram illustrating the "scan" capacitance measurement
 

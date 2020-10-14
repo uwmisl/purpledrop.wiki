@@ -42,7 +42,7 @@ is driven low and active pins are driven high. To apply a negative
 voltage, the top-plate is driven high along with all inactive pins and the active
 pins are driven low.
 
-.. figure:: /CapacitanceMeasurement/images/capacitance_sense_diagram.png
+.. figure:: CapacitanceMeasurement/images/capacitance_sense_diagram.png
 
   Figure 1
 
@@ -57,7 +57,7 @@ Current Integration
 -------------------
 
 .. _figure2:
-.. figure:: images/integrator_schematic.png
+.. figure:: CapacitanceMeasurement/images/integrator_schematic.png
 
   Figure 2
 

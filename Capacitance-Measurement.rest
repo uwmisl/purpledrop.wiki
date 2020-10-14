@@ -207,6 +207,7 @@ to a negative voltage.
 
 .. _figure5:
 .. figure:: CapacitanceMeasurement/images/active_measurement_sequence.png
+  :scale: 50%
 
   Figure 5: Timing diagram illustrating the "active" capacitance measurement
 
@@ -216,6 +217,7 @@ to -V_HV a short and constant time before the current measurement.
 
 .. _figure6:
 .. figure:: CapacitanceMeasurement/images/scan_measurement_sequence.png
+  :scale: 50%
 
   Figure 6: Timing diagram illustrating the "scan" capacitance measurement
 

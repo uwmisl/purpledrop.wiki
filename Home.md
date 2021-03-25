@@ -30,8 +30,6 @@ The drop actuation surface is provided by a removable cartridge board that insta
 
 [purpledrop-driver](https://github.com/uwmisl/purpledrop-driver) - The python driver/gateway for controlling a PurpleDrop
 
-[pdclient](https://github.com/uwmisl/pdclient) - A python library for controlling the PurpleDrop via the pdserver HTTP API
+[pdclient](https://github.com/uwmisl/pdclient) - A python library for writing scripts to control PurpleDrop via the pdserver HTTP API
 
-[pdcam](https://github.com/uwmisl/pdcam) - A utility for capturing video from an overhead raspberry pi camera
-
-[puddle](https://github.com/uwmisl/puddle) - A high level system for reliably controlling microfluidic devices
+[puddle](https://github.com/uwmisl/puddle) - A high level system for reliably controlling microfluidic devices (puddle is not currently being actively maintained and requires some updates to work with the current PurpleDrop interfaces)

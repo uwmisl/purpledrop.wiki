@@ -12,7 +12,7 @@ In addition to the electronics hardware, you will need a hydrophobic dielectric 
 
 See [[PurpleDrop 6.0 Setup and Usage]] for instructions on how to get started with the PurpleDrop hardware and software. 
 
-# Links
+# Project Links
 
 ## Hardware Designs
 
@@ -20,7 +20,7 @@ See [[PurpleDrop 6.0 Setup and Usage]] for instructions on how to get started wi
 
 The drop actuation surface is provided by a removable cartridge board that installs onto the main board. Some examples of electrode board designs can be found here:
  
-[Electrode Board v3](https://github.com/uwmisl/purpledrop/tree/master/cartridge) 
+[Electrode Board v3](https://github.com/uwmisl/pd-electrodeboard-pcb-v3) 
 
 [Electrode Board v4](https://github.com/uwmisl/pd-electrodeboard-pcb-v4)
 
